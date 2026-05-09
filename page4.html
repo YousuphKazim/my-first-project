@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZARA - Evening Wear Collection</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#000;
+      color:#fff;
+      overflow-x:hidden;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      display:flex;
+      min-height:100vh;
+      width:100%;
+    }
+
+    /* LEFT IMAGE */
+
+    .hero-left{
+      flex:1;
+      overflow:hidden;
+      background:#111;
+    }
+
+    .hero-left img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    /* RIGHT CONTENT */
+
+    .hero-right{
+      flex:1;
+      position:relative;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:60px 40px;
+    }
+
+    /* BIG ZARA WATERMARK */
+
+    .watermark{
+      position:absolute;
+      top:50%;
+      right:-10%;
+      transform:translateY(-50%);
+      font-size:20vw;
+      font-weight:bold;
+      color:rgba(255,255,255,0.04);
+      letter-spacing:-10px;
+      pointer-events:none;
+      user-select:none;
+      z-index:1;
+    }
+
+    /* CONTENT WRAPPER */
+
+    .content{
+      position:relative;
+      z-index:2;
+      max-width:480px;
+    }
+
+    .logo{
+      font-size:48px;
+      font-weight:300;
+      letter-spacing:15px;
+      margin-bottom:32px;
+    }
+
+    .text{
+      font-size:16px;
+      line-height:1.8;
+      font-weight:300;
+      margin-bottom:40px;
+      color:rgba(255,255,255,0.9);
+    }
+
+    /* BUTTON */
+
+    .btn{
+      display:inline-block;
+      padding:14px 36px;
+      background:#fff;
+      color:#000;
+      text-decoration:none;
+      font-size:14px;
+      letter-spacing:1px;
+      border:1px solid #fff;
+      transition:0.3s;
+      cursor:pointer;
+    }
+
+    .btn:hover{
+      background:#000;
+      color:#fff;
+      transform:scale(1.03);
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      .hero{
+        flex-direction:column;
+      }
+
+      .hero-left{
+        min-height:60vh;
+        max-height:60vh;
+      }
+
+      .hero-right{
+        padding:50px 30px;
+      }
+
+      .watermark{
+        font-size:35vw;
+        right:-20%;
+      }
+
+      .logo{
+        font-size:36px;
+        letter-spacing:10px;
+        margin-bottom:24px;
+      }
+
+      .text{
+        font-size:15px;
+        margin-bottom:32px;
+      }
+
+    }
+
+    @media(max-width:480px){
+
+      .hero-right{
+        padding:40px 24px;
+      }
+
+      .logo{
+        font-size:32px;
+        letter-spacing:8px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <!-- LEFT IMAGE -->
+
+    <div class="hero-left">
+      <img src="https://t4.ftcdn.net/jpg/02/52/37/29/360_F_252372949_wF016jZCxmO9eClldKatxjQSNlnTHEM3.jpg" alt="Model in red evening gown">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+
+    <div class="hero-right">
+
+      <!-- WATERMARK -->
+
+      <div class="watermark">ZARA</div>
+
+      <!-- CONTENT -->
+
+      <div class="content">
+        <h1 class="logo">ZARA</h1>
+        
+        <p class="text">
+          Lustrous Yet Understated. The New Evening 
+          Wear Collection Exclusively Offered At The 
+          Reopened Giorgio Armani Boutique In Los 
+          Angeles.
+        </p>
+
+        <a href="#" class="btn">See Collection</a>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

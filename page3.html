@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Page</title>
+
+
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      padding:40px 60px;
+    }
+
+   
+
+    .title{
+      text-align:center;
+      font-size:48px;
+      font-weight:300;
+      margin-bottom:40px;
+    }
+
+    
+
+    .filter-bar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:30px;
+      flex-wrap:wrap;
+      gap:20px;
+    }
+
+    .categories{
+      display:flex;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .categories button{
+      border:none;
+      background:none;
+      cursor:pointer;
+      font-size:15px;
+      color:#666;
+    }
+
+    .categories .active{
+      color:black;
+      font-weight:bold;
+    }
+
+    .filter-btn{
+      background:#1d2430;
+      color:white;
+      border:none;
+      padding:10px 20px;
+      cursor:pointer;
+    }
+
+    .filter-btn i{
+      margin-right:8px;
+    }
+
+    
+
+    .product-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:25px;
+    }
+
+    .product-card{
+      background:white;
+      overflow:hidden;
+      position:relative;
+      transition:0.3s;
+    }
+
+    .product-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .product-image{
+      position:relative;
+      height:320px;
+      overflow:hidden;
+      background:#eee;
+    }
+
+    .product-image img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    
+
+    .tag{
+      position:absolute;
+      top:12px;
+      left:12px;
+      background:#1d2430;
+      color:white;
+      font-size:12px;
+      padding:6px 12px;
+    }
+
+    .hot{
+      background:#ff6b6b;
+    }
+
+    
+
+    .product-info{
+      padding:15px;
+    }
+
+    .product-name{
+      font-size:16px;
+      font-weight:600;
+      margin-bottom:10px;
+    }
+
+    .product-category{
+      color:#888;
+      font-size:14px;
+      margin-bottom:10px;
+    }
+
+    .price{
+      display:flex;
+      gap:10px;
+      align-items:center;
+    }
+
+    .old-price{
+      text-decoration:line-through;
+      color:#999;
+      font-size:14px;
+    }
+
+    .new-price{
+      color:#ff6b6b;
+      font-weight:bold;
+    }
+
+   
+
+    @media(max-width:992px){
+
+      .product-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+      body{
+        padding:30px;
+      }
+
+    }
+
+    @media(max-width:600px){
+
+      .product-grid{
+        grid-template-columns:1fr;
+      }
+
+      .title{
+        font-size:35px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- TITLE -->
+
+  <h1 class="title">
+    Or Subscribe To The Newsletter
+  </h1>
+
+  <!-- FILTER BAR -->
+
+  <div class="filter-bar">
+
+    <div class="categories">
+      <button class="active">All Products</button>
+      <button>T-Shirt</button>
+      <button>Hoodies</button>
+      <button>Jacket</button>
+    </div>
+
+    <button class="filter-btn">
+      <i class="fa-solid fa-filter"></i>
+      Filter
+    </button>
+
+  </div>
+
+  
+
+  <section class="product-grid">
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/7ad1e78404d349ad935d0dccc9b4da43_9366/Premium_Track_Pant_Burgundy_JV7608_HM1.jpg">
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-name">
+          Adidas Clasic Joggers
+        </div>
+
+        <div class="product-category">
+          Dress
+        </div>
+
+        <div class="price">
+          <span>$63.85</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw8ca664f9/nk/af5/6/7/c/a/6/af567ca6_c52a_47b5_9405_19b2868ef7dd.jpg?sw=700&sh=700&sm=fit&q=100&strip=false">
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-name">
+          Nike Sportswear Futura Luxe
+        </div>
+
+        <div class="product-category">
+          Bag
+        </div>
+
+        <div class="price">
+          <span>$130.00</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3OnSTXFBIvBBt1jVcqYcIrsarrhfeHrkxg&s">
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-name">
+          Geometric Print Scarf
+        </div>
+
+        <div class="product-category">
+          Scarf
+        </div>
+
+        <div class="price">
+          <span>$53.00</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+
+        <div class="tag">
+          SALE
+        </div>
+
+        <img src="https://razziwp.com/black-friday/wp-content/uploads/sites/29/2020/12/m31.jpg">
+
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-name">
+          Yellow Reserved Hoodie
+        </div>
+
+        <div class="product-category">
+          Dress
+        </div>
+
+        <div class="price">
+          <span class="old-price">$364.00</span>
+          <span class="new-price">$155.00</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+
+        <div class="tag hot">
+          HOT
+        </div>
+
+        <img src="https://mlk0wqgbvogy.i.optimole.com/6AvAmP0-R_9VglHA/w:auto/h:auto/q:mauto/http://iinara.com/wp-content/uploads/2020/12/w51.jpg">
+
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-name">
+          Basic Dress Green
+        </div>
+
+        <div class="product-category">
+          Dress
+        </div>
+
+        <div class="price">
+          <span>$236.00</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+
+        <div class="tag">
+          SALE
+        </div>
+
+        <img src="https://a.scdn.gr/images/sku_main_images/049220/49220293/fixedratio_20251014105025_nike_air_zoom_pegasus_40_dv3853_006_andrika_athlitika_papoutsia_running_leyka.jpeg">
+
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-name">
+          Nike Air Zoom Pegasus
+        </div>
+
+        <div class="product-category">
+          Shoe
+        </div>
+
+        <div class="price">
+          <span class="old-price">$220.00</span>
+          <span class="new-price">$198.00</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCT 7 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="https://static.nike.com/a/images/t_web_pdp_936_v2/f_auto/d67b0045-8d0a-4aac-a1c8-d7d7378f75ef/AS+M+NK+RPL+MILER+JKT.png">
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-name">
+          Nike Repel Miller
+        </div>
+
+        <div class="product-category">
+          Dress
+        </div>
+
+        <div class="price">
+          <span>$120.50</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCT 8 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="https://www.novaclothing.co.uk/cdn/shop/files/886895684842_1.jpg?v=1756799988&width=1946">
+      </div>
+
+      <div class="product-info">
+
+        <div class="product-name">
+          Nike Sportswear Futura Luxe
+        </div>
+
+        <div class="product-category">
+          Glasses
+        </div>
+
+        <div class="price">
+          <span>$160.00</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
+```

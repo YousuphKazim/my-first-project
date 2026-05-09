@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coral Fashion</title>
+
+  
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      width:100%;
+      padding:20px 80px;
+    }
+
+    .top-nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:25px;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:500;
+      letter-spacing:2px;
+    }
+
+    .nav-icons{
+      display:flex;
+      gap:20px;
+      font-size:14px;
+    }
+
+    .nav-icons i{
+      margin-right:5px;
+    }
+
+    .menu{
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      font-size:13px;
+    }
+
+    .menu a{
+      text-decoration:none;
+      color:#000;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:60px 120px;
+      min-height:80vh;
+    }
+
+    .hero-text{
+      width:45%;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      font-weight:300;
+      margin-bottom:30px;
+    }
+
+    .hero-text p{
+      font-size:26px;
+      line-height:1.7;
+      margin-bottom:40px;
+      color:#222;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#1e2530;
+      color:white;
+      padding:18px 35px;
+      text-decoration:none;
+      font-size:20px;
+    }
+
+    .btn i{
+      margin-right:10px;
+    }
+
+    /* IMAGE */
+
+    .hero-image{
+      width:40%;
+      display:flex;
+      justify-content:center;
+    }
+
+    .image-box{
+      width:350px;
+      height:450px;
+      border-top-left-radius:150px;
+      border-bottom-right-radius:150px;
+      overflow:hidden;
+      background:white;
+      position:relative;
+    }
+
+    .image-box img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:992px){
+
+      .hero{
+        flex-direction:column;
+        text-align:center;
+        padding:50px 30px;
+      }
+
+      .hero-text{
+        width:100%;
+        margin-bottom:50px;
+      }
+
+      .hero-image{
+        width:100%;
+      }
+
+      .menu{
+        flex-wrap:wrap;
+        gap:20px;
+      }
+
+      nav{
+        padding:20px 30px;
+      }
+
+      .hero-text h1{
+        font-size:45px;
+      }
+
+      .hero-text p{
+        font-size:20px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <div class="top-nav">
+
+      <div>
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+
+      <div class="logo">
+         CORAL 
+      </div>
+
+      <div class="nav-icons">
+        <div>
+          <i class="fa-solid fa-user"></i> Account
+        </div>
+
+        <div>
+          <i class="fa-solid fa-bag-shopping"></i> Shopping
+        </div>
+      </div>
+
+    </div>
+
+    <div class="menu">
+      <a href="#">Jewelry & Accessories</a>
+      <a href="#">Clothing & Shoes</a>
+      <a href="#">Home & Living</a>
+      <a href="#">Wedding & Party</a>
+      <a href="#">Toys & Entertainment</a>
+      <a href="#">Art & Collectibles</a>
+      <a href="#">Craft Supplies & Tools</a>
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>Collections</h1>
+
+      <p>
+        You Can Explore And Shop Many Different Collection
+        From Various Brands Here.
+      </p>
+
+      <a href="#" class="btn">
+        <i class="fa-solid fa-bag-shopping"></i>
+        Shop Now
+      </a>
+
+    </div>
+
+    <div class="hero-image">
+
+      <div class="image-box">
+        <img src="https://images.ctfassets.net/kwdn1ewlse0d/1N3R2EJvs2Jl8W1ulmRHIh/321a7db209e6f7e70f3968fabbaec231/Image1.jpg" alt="">
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
+
+
